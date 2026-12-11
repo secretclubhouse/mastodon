@@ -26,7 +26,10 @@ body:has(> .scc-chrome) {
   box-sizing: border-box;
 }
 
-.scc-masthead__brand {
+// Two classes, not one: _public.scss colours every link under
+// `body:has(> .scc-chrome)` (0,1,2), which beat a lone class and painted the
+// wordmark Paper's teal on this always-night band (2.3:1).
+.scc-masthead .scc-masthead__brand {
   display: flex;
   align-items: center;
   gap: 0.75rem;
