@@ -43,4 +43,5 @@
     = yield :header_tags
 
   %body{ class: body_classes }
+    = render 'scc/chrome'
     = content_for?(:content) ? yield(:content) : yield
